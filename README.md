@@ -25,6 +25,7 @@ Python · TypeScript · React · LangChain · n8n · SQL/PostgreSQL · AWS · Do
 | Project | What it is |
 |---|---|
 | [**AI-News-Update**](https://github.com/DavidGaso1/AI-News-Update) | Fully automated daily AI news digest — cron-fetched, deduped, emailed, deployed to Vercel. [Live site](https://ainl.vercel.app) |
+| [**about_davidson**](https://github.com/DavidGaso1/about_davidson) | My portfolio site — React/TypeScript with WebGL. [Live](https://david.dgi.qzz.io) |
 | [**HealthRAG**](https://github.com/DavidGaso1/HealthRAG) | Nigeria-first synthetic-only health triage prototype with grounded RAG |
 | [**VIZO-RAG**](https://github.com/DavidGaso1/VIZO-RAG) | Source-grounded RAG assistant — LangChain, ChromaDB, Hugging Face embeddings, Gemini |
 | [**financial-statement-pipeline**](https://github.com/DavidGaso1/financial-statement-pipeline) | OCR + extraction pipeline for scanned Nigerian financial statements |
