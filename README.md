@@ -2,7 +2,8 @@
 
 **AI Developer** building agentic AI systems, RAG pipelines, and automation from Abuja, Nigeria 🇳🇬
 
-[![Email](https://img.shields.io/badge/Email-derocton%40gmail.com-blue)](mailto:derocton@gmail.com)
+[![Email](https://img.shields.io/badge/Email-ahuruezenmadavidson%40gmail.com-blue)](mailto:ahuruezenmadavidson@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-%2B2349061505041-green)](tel:+2349061505041)
 [![Portfolio](https://img.shields.io/badge/Portfolio-david.dgi.qzz.io-cyan)](https://david.dgi.qzz.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-davidson--ahuruezenma-blue)](https://linkedin.com/in/davidson-ahuruezenma-33a773294)
 
@@ -38,4 +39,4 @@ Python · TypeScript · React · LangChain · n8n · SQL/PostgreSQL · AWS · Do
 
 ---
 
-*Open to remote AI Developer / AI Automation roles. Let's connect — derocton@gmail.com*
+*Open to remote AI Developer / AI Automation roles. Let's connect — ahuruezenmadavidson@gmail.com · +234 906 150 5041*
